@@ -1,5 +1,7 @@
 # LiviLarmClok
 
+Video: https://youtu.be/brKPrxSNGcg
+
 Digital alarm clock firmware and 3D-printable 60° desktop stand for the **M5Stack Tab5** (`ESP32-P4`, 5" `1280×720` IPS display).
 
 ## Features
